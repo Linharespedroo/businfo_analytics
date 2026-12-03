@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T02:37:45.491Z",
+  "generatedAt": "2026-12-03T07:27:19.896Z",
   "pipelineVersion": "1.0.0",
-  "rangeStart": "2026-09-04",
-  "rangeEnd": "2026-12-02",
+  "rangeStart": "2026-09-05",
+  "rangeEnd": "2026-12-03",
   "source": "sample",
-  "sizeBytes": 397570
+  "sizeBytes": 397571
 }
